@@ -5,7 +5,7 @@ A collection of quantitative finance projects in Python, built to understand der
 <p align="center">
   <img src="plot-image.png" alt="Monte Carlo vs Black-Scholes convergence and simulated price distributions" width="850"/>
   <br/>
-  <em>Monte Carlo pricing of a European call converging to the Black-Scholes price, with the simulated log-returns (normal) and terminal prices (log-normal) checked against their analytical densities.</em>
+  <em>Monte Carlo pricing of a European call converging to the Black-Scholes price, standard error in approximation converging as 1/sqrt(n) with the simulated log-returns (normal) and terminal prices (log-normal) checked against their analytical densities.</em>
 </p>
 
 ## Highlights
