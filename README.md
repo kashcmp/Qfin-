@@ -36,18 +36,10 @@ The main project. The hypothesis is that short-dated SPY implied volatility over
 5. **Execution and hedging.** The position sells calls at the bid, buys back at the ask about 5 trading days later, and delta-hedges daily with the underlying, so P&L reflects the volatility move rather than the direction of SPY. Position size is capped by quoted size.
 6. **Evaluation.** The first third of the sample is held out to calibrate the signal threshold, and performance is reported on the rest, with P&L broken down by signal strength to check the signal is monotonic.
 
-**Results** <!-- TODO(Danny): fill in from the latest run of Models/mean_reversion.py, or delete this table if you'd rather not publish numbers yet -->
+_reversion_2025test.py` is an earlier, simpler version of the strategy (z-score and distance filters only), kept for comparison.
 
-| Metric | Value |
-|---|---|
-| Test period | TBD |
-| Number of trades | TBD |
-| Win rate | TBD |
-| Annualised Sharpe ratio | TBD |
-| Annualised Sortino ratio | TBD |
-| Max drawdown | TBD |
 
-`Models/mean_reversion_2025test.py` is an earlier, simpler version of the strategy (z-score and distance filters only), kept for comparison.
+** Currently working on Straddle model 
 
 ### 2. Data pipeline (`Data Collection/`)
 
@@ -64,7 +56,7 @@ The main project. The hypothesis is that short-dated SPY implied volatility over
 
 `ibapitest.py` and `ibapi_run.py` connect to TWS through the official `ibapi` client, subscribe to option market data for SPY, AAPL and GOOGL, and stream timestamped option prices, implied volatility and Greeks, with a live-updating plot. `implied_vol_surface.py` is the start of a live IV surface built on the same connection.
 
-## Tech stack
+## Soft
 
 **Language:** Python <br/>
 **Numerical and statistics:** NumPy, SciPy (root finding, regression, distributions), pandas <br/>
@@ -103,15 +95,7 @@ The strategy needs the option dataset, which is not included in the repository b
 
 The IBKR scripts need `ibapi` and Trader Workstation or IB Gateway running locally with the API enabled on port 7497 (paper trading).
 
-## Status and next steps
-
-This is an active learning repository, so some scripts are exploratory. Planned work:
-
-- Refine the entry signal (the latest commit adds exit timing that waits for the IV spike to fade) <!-- TODO(Danny): edit to match what you're actually working on next -->
-- Extend the strategy to puts and other underlyings
-- Finish the live implied volatility surface from IBKR data
-- Package shared pricing code into a module with unit tests
 
 ## About
 
-Built by **[Your name]**, [course and year] at [university]. [LinkedIn] · [email] <!-- TODO(Danny): fill in, or delete this section -->
+Built by **Danny Kashanin**, Physics at Imperial.   danny.kashanin@gmail.com <!-- TODO(Danny): fill in, or delete this section -->
