@@ -3,7 +3,7 @@
 A collection of quantitative finance projects in Python, built to understand derivatives pricing and volatility trading from first principles. The work runs from stochastic process simulation and Monte Carlo option pricing up to a full data pipeline and a backtested, delta-hedged implied volatility mean reversion strategy on SPY options.
 
 <p align="center">
-  <img src="plot-image.png" alt="Monte Carlo vs Black-Scholes convergence and simulated price distributions" width="850"/>
+  <img src="plot-image-3.png" alt="Monte Carlo vs Black-Scholes convergence and simulated price distributions" width="850"/>
   <br/>
   <em>Monte Carlo pricing of a European call converging to the Black-Scholes price, standard error in approximation converging as 1/sqrt(n) with the simulated log-returns (normal) and terminal prices (log-normal) checked against their analytical densities.</em>
 </p>
